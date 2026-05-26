@@ -1,0 +1,7 @@
+{
+    "DockerRun.DisableDockerrc": true,
+    "DockerRun.Containers": [
+        "251402b94043",
+        "2d26222cf06a"
+    ]
+}
